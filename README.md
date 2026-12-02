@@ -1,4 +1,4 @@
-# StudyPilot AI
+# Stud AI
 
 A web platform that generates quizzes from study material using AI and stores each user's progress.
 
